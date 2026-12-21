@@ -1,0 +1,11 @@
+.DS_Store
+._*
+Thumbs.db
+node_modules/
+*.zip
+*.jpg
+*.jpeg
+*.heic
+*.HEIC
+**/photos/
+.env*

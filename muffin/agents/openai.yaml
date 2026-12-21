@@ -1,0 +1,4 @@
+interface:
+  display_name: "muffin"
+  short_description: "打开你的黑白小猫 muffin，转一转看它，摸摸它的肚皮"
+  default_prompt: "用 $muffin 打开我的 3D 小猫，我想摸摸它的肚皮。"
